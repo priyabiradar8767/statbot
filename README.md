@@ -1,56 +1,160 @@
-# `postgrest-js`
+StatBot – AI-Powered CSV Data Analysis Chatbot
 
-[![Build](https://github.com/supabase/postgrest-js/workflows/CI/badge.svg)](https://github.com/supabase/postgrest-js/actions?query=branch%3Amaster)
-[![Package](https://img.shields.io/npm/v/@supabase/postgrest-js)](https://www.npmjs.com/package/@supabase/postgrest-js)
-[![License: MIT](https://img.shields.io/npm/l/@supabase/postgrest-js)](#license)
-[![pkg.pr.new](https://pkg.pr.new/badge/supabase/postgrest-js)](https://pkg.pr.new/~/supabase/postgrest-js)
+StatBot is an AI-powered web application that transforms the way users analyze CSV datasets. Instead of writing SQL queries or Python code, users can simply upload a CSV file and ask questions in plain English. The application understands the dataset, performs intelligent data analysis, generates visualizations, and provides meaningful insights through an interactive chatbot.
+
+⸻
+LIVE DEMO LINK - 
+
+ Features
+
+*  Upload and analyze CSV datasets
+*  AI-powered chatbot for natural language queries
+*  Automatic charts and visualizations
+*  Statistical summaries and descriptive analytics
+*  Intelligent dataset understanding
+*  Conversational data exploration
+*  Export analysis reports
+* Chat history support
+* Fast and responsive interface
+
+⸻
+
+Tech Stack
+
+Frontend
+
+* React.js
+* Tailwind CSS
+* Axios
+
+Backend
+
+* FastAPI
+* Python
+
+AI & Data Processing
+
+* OpenAI API
+* Pandas
+* NumPy
+* Scikit-learn
+
+Database
+
+* SQLite / PostgreSQL
+
+Visualization
+
+* Plotly
+* Matplotlib
+
+⸻
+
+ How It Works
+
+1. Upload a CSV dataset.
+2. The backend processes and understands the dataset.
+3. AI identifies column names, data types, and relationships.
+4. Ask questions in plain English.
+5. The system performs the required analysis using Pandas.
+6. AI explains the results and generates charts.
+7. Export reports or continue exploring the data.
 
 
-Isomorphic JavaScript client for [PostgREST](https://postgrest.org). The goal of this library is to make an "ORM-like" restful interface.
+⸻
 
-Full documentation can be found [here](https://supabase.github.io/postgrest-js/v2).
+Example Questions
 
-### Quick start
+* What is the average salary?
+* Show the top 10 selling products.
+* Which region generated the highest revenue?
+* Display monthly sales trends.
+* Find missing values.
+* Show the correlation between profit and sales.
+* Create a bar chart for product categories.
+* Which employee has the highest performance?
 
-Install
+⸻
 
-```bash
-npm install @supabase/postgrest-js
-```
+📂 Project Structure
 
-Usage
+StatBot/
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   ├── models/
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   ├── components/
+│   └── package.json
+│
+├── uploads/
+├── reports/
+├── README.md
+└── LICENSE
 
-```js
-import { PostgrestClient } from '@supabase/postgrest-js'
+⸻
 
-const REST_URL = 'http://localhost:3000'
-const postgrest = new PostgrestClient(REST_URL)
-```
+Getting Started
 
-- select(): https://supabase.com/docs/reference/javascript/select
-- insert(): https://supabase.com/docs/reference/javascript/insert
-- update(): https://supabase.com/docs/reference/javascript/update
-- delete(): https://supabase.com/docs/reference/javascript/delete
+Clone the Repository
 
-#### Custom `fetch` implementation
+git clone https://github.com/your-username/StatBot.git
+cd StatBot
 
-`postgrest-js` uses the [`cross-fetch`](https://www.npmjs.com/package/cross-fetch) library to make HTTP requests, but an alternative `fetch` implementation can be provided as an option. This is most useful in environments where `cross-fetch` is not compatible, for instance Cloudflare Workers:
+Backend Setup
 
-```js
-import { PostgrestClient } from '@supabase/postgrest-js'
+cd backend
+python -m venv venv
+source venv/bin/activate      # macOS/Linux
+# venv\Scripts\activate       # Windows
+pip install -r requirements.txt
+uvicorn app:app --reload
 
-const REST_URL = 'http://localhost:3000'
-const postgrest = new PostgrestClient(REST_URL, {
-  fetch: (...args) => fetch(...args),
-})
-```
+Frontend Setup
 
-## License
+cd frontend
+npm install
+npm run dev
 
-This repo is licensed under MIT License.
+⸻
 
-## Sponsors
+Future Enhancements
 
-We are building the features of Firebase using enterprise-grade, open source products. We support existing communities wherever possible, and if the products don’t exist we build them and open source them ourselves. Thanks to these sponsors who are making the OSS ecosystem better for everyone.
+* AI-generated dashboards
+* Predictive analytics
+* Multi-file dataset support
+* PDF and Excel report export
+* Voice-based data queries
+* User authentication
+* Cloud deployment
+* Real-time collaboration
 
-[![New Sponsor](https://user-images.githubusercontent.com/10214025/90518111-e74bbb00-e198-11ea-8f88-c9e3c1aa4b5b.png)](https://github.com/sponsors/supabase)
+⸻
+
+Contributing
+
+Contributions are welcome! Feel free to fork this repository, create a feature branch, and submit a pull request.
+
+⸻
+
+License
+
+This project is licensed under the MIT License.
+
+⸻
+
+ Author
+
+Priya biradar
+
+B.Tech Computer Science Engineering
+
+Passionate about Artificial Intelligence, Full-Stack Development, and Data Analytics.
+
+⸻
+
+ If you found this project useful, consider giving it a star on GitHub!
