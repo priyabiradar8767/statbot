@@ -3,7 +3,7 @@ StatBot – AI-Powered CSV Data Analysis Chatbot
 StatBot is an AI-powered web application that transforms the way users analyze CSV datasets. Instead of writing SQL queries or Python code, users can simply upload a CSV file and ask questions in plain English. The application understands the dataset, performs intelligent data analysis, generates visualizations, and provides meaningful insights through an interactive chatbot.
 
 ⸻
-LIVE DEMO LINK - 
+LIVE DEMO LINK - https://priya.insforge.site 
 
  Features
 
